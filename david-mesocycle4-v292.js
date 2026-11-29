@@ -1,9 +1,9 @@
 (() => {
-  const VERSION='v2.95';
+  const VERSION='v3.01';
   const ID='mesociclo-4-2026-11-09';
   const CARDIO_ID='cardio-mesociclo-4-2026-11-09';
   const START='2026-11-09', END='2026-12-13';
-  const REVISION='m4-semana3-ajustada-v4';
+  const REVISION='m4-semana4-pico-upper-v5';
 
   const clone=x=>JSON.parse(JSON.stringify(x));
   const iso=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;};
@@ -37,61 +37,61 @@
   const MASTER=[
     {id:'dia-1',name:'Upper A',emphasis:'Torso · fuerza/hipertrofia · 50-60 min',exercises:[
       E('press-banca','Press banca con barra','kg/lado',120,
-        W5(4,4,4,4,2),W5('6','7','8','8','5'),W5('3','2-3','2','1','4'),W5('16,25','16,25','16,25','16,25','16,25'),
-        {'3':'Si 4x8 obliga a bajar de RIR 2, mantener 4x7.','4':'Semana 4: primeras series RIR 2-1; última serie RIR 1. No alcanzar fallo muscular.'}),
+        W5(4,4,4,4,2),W5('6','7','8','7-8','5'),W5('3','2-3','2','1-2','4'),W5('16,25','16,25','16,25','16,25','16,25'),
+        {'3':'Si 4x8 obliga a bajar de RIR 2, mantener 4x7.','4':'Primeras series aproximadamente RIR 2; última serie RIR 1 si la técnica se mantiene. Si persiste fatiga importante del C3 de 17 km, mantener RIR 2 toda la sesión.'}),
       E('remo-maquina','Remo pecho apoyado / máquina','kg/lado',120,
-        W5(4,4,4,4,2),W5('8','9','10','10','6'),W5('3','2-3','2','1','4'),W5('30','30','30','30','30'),
-        {'4':'Semana 4: última serie RIR 1; no forzar fallo.'}),
+        W5(4,4,4,4,2),W5('8','9','10','9-10','6'),W5('3','2-3','2','1-2','4'),W5('30','30','30','30','30'),
+        {'4':'Primeras series RIR 2; última serie puede llegar a RIR 1 sin fallo muscular.'}),
       E('press-inclinado','Press inclinado con mancuernas','kg manc.',120,
-        W5(2,2,3,2,1),W5('7','8','8-9','9','6'),W5('3','2-3','2','1-2','4'),W5('22','22','22','22','20-22'),
-        {'3':'Priorizar 3x8 limpios; no forzar 9 si vuelve a resultar muy exigente.'}),
+        W5(2,2,3,3,1),W5('7','8','8-9','8','6'),W5('3','2-3','2','1-2','4'),W5('22','22','22','22','20-22'),
+        {'3':'Priorizar 3x8 limpios; no forzar 9 si vuelve a resultar muy exigente.','4':'Si colocar las mancuernas de 22 kg resulta incómodo o inseguro, reducir a 20 kg. Mantener RIR 1-2 sin fallo.'}),
       E('jalon-neutro','Jalón al pecho agarre neutro','kg',120,
-        W5(2,2,3,2,1),W5('10','11','12','12','8'),W5('3','2-3','2','1-2','4'),W5('40','40','40','40','40'),
-        {},'Si el bíceps domina el movimiento, mantener técnica y no buscar repeticiones extra.'),
+        W5(2,2,3,3,1),W5('10','11','12','12','8'),W5('3','2-3','2','1-2','4'),W5('40','40','40','40','40'),
+        {'4':'Mantener 3x12 con técnica limpia; no sacrificar RIR objetivo.'},'Si el bíceps domina el movimiento, mantener técnica y no buscar repeticiones extra.'),
       E('elevaciones-laterales-polea','Elevaciones laterales en polea','kg',90,
         W5(1,0,0,0,0),W5('17','—','—','—','—'),W5('3','—','—','—','—'),W5('2,5','—','—','—','—'),
         {'2':'Movido a Especialización desde Semana 2.','3':'Movido a Especialización.','4':'Movido a Especialización.','5':'OMITIR en taper.'}),
       E('curl-biceps','Curl bíceps en banco inclinado','kg manc.',90,
         W5(2,2,2,2,1),W5('10','11','12','12','8'),W5('3','2-3','2','1-2','4'),W5('12','12','12','12','12')),
       E('extension-triceps-polea','Extensión de tríceps en polea','kg',90,
-        W5(2,2,2,2,1),W5('9','10','12-13','11','8'),W5('3','2-3','2','1-2','4'),W5('22,5','22,5','22,5','22,5','22,5'))
+        W5(2,2,2,2,1),W5('9','10','12-13','13','8'),W5('3','2-3','2','1-2','4'),W5('22,5','22,5','22,5','22,5','22,5'))
     ]},
 
     {id:'dia-2',name:'Lower A',emphasis:'Pierna · dominante de rodilla + core · conservador para carrera/pádel',exercises:[
       E('sentadilla-trasera','Sentadilla trasera','kg/lado',120,
-        W5(3,3,2,2,2),W5('6','7','6','6','5'),W5('3','2-3','3-4','3','4'),W5('22,5','22,5','25','22,5','22,5')),
+        W5(3,3,2,0,2),W5('6','7','6','—','5'),W5('3','2-3','3-4','3','4'),W5('22,5','22,5','25','22,5','22,5')),
       E('prensa-inclinada','Prensa inclinada','kg/lado',120,
-        W5(3,3,2,2,1),W5('8','9','8','8','8'),W5('3','2-3','3-4','3','4'),W5('30','30','30','30','25-30')),
+        W5(3,3,2,0,1),W5('8','9','8','—','8'),W5('3','2-3','3-4','3','4'),W5('30','30','30','30','25-30')),
       E('extension-cuadriceps','Extensión de cuádriceps','kg',90,
-        W5(3,3,2,2,0),W5('12','13','12','12','—'),W5('3','2-3','3-4','3','—'),W5('25','25','25','25','—'),
+        W5(3,3,2,0,0),W5('12','13','12','—','—'),W5('3','2-3','3-4','3','—'),W5('25','25','25','25','—'),
         {'4':'Semana 4: objetivo 1-2 series; la segunda serie es opcional dentro del rango pautado.','5':'OMITIR en taper.'}),
       E('curl-femoral-tumbado','Curl femoral tumbado','kg',90,
-        W5(3,3,2,2,0),W5('8','9','8','8','—'),W5('3','2-3','4','3','—'),W5('20','20','20','20','—'),
+        W5(3,3,2,0,0),W5('8','9','8','—','—'),W5('3','2-3','4','3','—'),W5('20','20','20','20','—'),
         {'3':'1-2 series: priorizar 1 serie si persiste carga en femorales; la segunda es opcional.','4':'Semana 4: objetivo 1-2 series; la segunda serie es opcional dentro del rango pautado.','5':'OMITIR en taper.'}),
       E('gemelos-sentado','Gemelos sentado','kg',90,
-        W5(3,3,0,2,0),W5('12','13','—','12','—'),W5('3','2-3','—','3','—'),W5('37,5','37,5','—','37,5','—'),
+        W5(3,3,0,0,0),W5('12','13','—','—','—'),W5('3','2-3','—','3','—'),W5('37,5','37,5','—','37,5','—'),
         {'3':'OMITIR por molestias recientes de gemelos.','4':'Semana 4: objetivo 1-2 series; la segunda serie es opcional dentro del rango pautado.','5':'OMITIR en taper.'}),
       E('plancha','Plancha abdominal','',60,
-        W5(2,2,1,1,1),W5('45-60 s','45-60 s','45 s','45 s','30-45 s'),W5('técnico','técnico','técnico','técnico','técnico'),W5('Sin carga','Sin carga','Sin carga','Sin carga','Sin carga')),
+        W5(2,2,1,0,1),W5('45-60 s','45-60 s','45 s','—','30-45 s'),W5('técnico','técnico','técnico','técnico','técnico'),W5('Sin carga','Sin carga','Sin carga','Sin carga','Sin carga')),
       E('pallof-press','Pallof Press','kg',60,
-        W5(2,2,1,1,1),W5('12-15/lado','12-15/lado','12/lado','12/lado','10/lado'),W5('técnico','técnico','técnico','técnico','técnico'),W5('10','10','10','10','10'))
+        W5(2,2,1,0,1),W5('12-15/lado','12-15/lado','12/lado','—','10/lado'),W5('técnico','técnico','técnico','técnico','técnico'),W5('10','10','10','10','10'))
     ]},
 
     {id:'dia-3',name:'Upper B',emphasis:'Espalda, hombro y pecho · dominadas asistidas a mayor rango de repeticiones · 50-60 min',exercises:[
       E('dominadas','Dominadas asistidas','kg ayuda',120,
-        W5(4,4,4,4,2),W5('4','8-10','8-9','10','6-8'),W5('3','2-3','2','1-2','4'),W5('Peso corporal','Asistencia necesaria','14','Asistencia necesaria','Asistencia necesaria'),
-        {'2':'Usar la asistencia necesaria para mantener técnica limpia y que todas las series queden dentro de 8-10 repeticiones.','3':'14 kg de asistencia como referencia. Ajustar asistencia para completar 4x8-9 con técnica limpia y RIR 2; más asistencia = menor carga efectiva.','4':'Usar la asistencia necesaria para mantener técnica limpia. No alcanzar fallo.','5':'Taper: asistencia suficiente para mantener RIR 4.'}),
+        W5(4,4,4,4,2),W5('4','8-10','8-9','8-9','6-8'),W5('3','2-3','2','1-2','4'),W5('Peso corporal','Asistencia necesaria','14','14','Asistencia necesaria'),
+        {'2':'Usar la asistencia necesaria para mantener técnica limpia y que todas las series queden dentro de 8-10 repeticiones.','3':'14 kg de asistencia como referencia. Ajustar asistencia para completar 4x8-9 con técnica limpia y RIR 2; más asistencia = menor carga efectiva.','4':'14 kg de asistencia como referencia. Buscar RIR 1 en la última serie solo con técnica limpia; ajustar asistencia si es necesario.','5':'Taper: asistencia suficiente para mantener RIR 4.'}),
       E('press-militar','Press militar','kg/lado + barra',120,
-        W5(4,4,4,4,2),W5('6','6-7','6-7','7','4'),W5('3','2-3','2','1','4'),W5('6,25','6,25','6,25','6,25','6,25'),
-        {'4':'Semana 4: última serie puede llegar a RIR 1; no alcanzar fallo.'}),
+        W5(4,4,4,4,2),W5('6','6-7','6-7','6','4'),W5('3','2-3','2','1-2','4'),W5('6,25','6,25','6,25','6,25','6,25'),
+        {'4':'No forzar progresión de repeticiones si compromete el RIR objetivo. Última serie puede llegar a RIR 1 sin fallo.'}),
       E('remo-polea-baja','Remo en polea baja','kg',120,
-        W5(2,3,3,3,1),W5('9','10','11','11','6-8'),W5('3','2-3','2','1-2','4'),W5('40','40','40','40','40')),
+        W5(2,3,3,3,1),W5('9','10','11','11-12','6-8'),W5('3','2-3','2','1-2','4'),W5('40','40','40','40','40')),
       E('aperturas-maquina','Aperturas en máquina','kg',90,
-        W5(2,3,3,3,1),W5('9','10','11','11','6-8'),W5('3','2-3','2','1-2','4'),W5('22,5','22,5','22,5','22,5','22,5')),
+        W5(2,3,3,3,1),W5('9','10','11','11-12','6-8'),W5('3','2-3','2','1-2','4'),W5('22,5','22,5','22,5','22,5','22,5')),
       E('fondos-paralela','Fondos en paralelas','peso corporal',120,
         W5(2,3,3,3,1),W5('10','11','12','12','6'),W5('3','2-3','2','1-2','4'),W5('Peso corporal','Peso corporal','Peso corporal','Peso corporal','Peso corporal')),
       E('facepull','Face Pull','kg',90,
-        W5(1,2,2,2,1),W5('16','18','20','20','12'),W5('3','2-3','2','1-2','4'),W5('20','20','20','20','20')),
+        W5(1,2,2,2,1),W5('16','18','20','18-19','12'),W5('3','2-3','2','1-2','4'),W5('20','20','20','20','20')),
       E('pajaros-peck-deck','Pájaros en Peck Deck','kg',90,
         W5(1,0,0,0,0),W5('16','—','—','—','—'),W5('3','—','—','—','—'),W5('10','—','—','—','—'),
         {'2':'Eliminado de Upper B desde Semana 2; trabajo concentrado en Especialización.','3':'Eliminado de Upper B.','4':'Eliminado de Upper B.','5':'OMITIR.'})
@@ -99,25 +99,25 @@
 
     {id:'dia-4',name:'Lower B',emphasis:'Pierna · cadena posterior + core · conservador para carrera/pádel',exercises:[
       E('peso-muerto-rumano-dia4','Peso muerto rumano','kg/lado',120,
-        W5(3,3,0,2,0),W5('7','7-8','—','6','—'),W5('3','2-3','2','3','—'),W5('16,25','16,25','16,25','16,25','—'),
+        W5(3,3,0,0,0),W5('7','7-8','—','—','—'),W5('3','2-3','2','3','—'),W5('16,25','16,25','16,25','16,25','—'),
         {'5':'OMITIR en taper.'}),
       E('sentadilla-bulgara','Sentadilla búlgara','kg/lado',120,
-        W5(2,3,0,2,0),W5('8','10','—','8','—'),W5('3','2-3','2','3','—'),W5('7,5','7,5','7,5','7,5','—'),
+        W5(2,3,0,0,0),W5('8','10','—','—','—'),W5('3','2-3','2','3','—'),W5('7,5','7,5','7,5','7,5','—'),
         {'4':'Semana 4: objetivo 1-2 series; la segunda serie es opcional dentro del rango pautado.','5':'OMITIR en taper.'}),
       E('hip-thrust','Hip Thrust','kg',120,
-        W5(3,3,0,2,0),W5('8','9','—','8','—'),W5('3','2-3','2','3','—'),W5('25','25','25','25','—'),
+        W5(3,3,0,0,0),W5('8','9','—','—','—'),W5('3','2-3','2','3','—'),W5('25','25','25','25','—'),
         {'4':'Semana 4: objetivo 1-2 series; la segunda serie es opcional dentro del rango pautado.','5':'OMITIR en taper.'}),
       E('curl-femoral-sentado','Curl femoral sentado','kg',90,
-        W5(3,3,0,2,0),W5('10','11','—','10','—'),W5('3','2-3','2','3','—'),W5('32,5','32,5','32,5','32,5','—'),
+        W5(3,3,0,0,0),W5('10','11','—','—','—'),W5('3','2-3','2','3','—'),W5('32,5','32,5','32,5','32,5','—'),
         {'4':'Semana 4: objetivo 1-2 series; la segunda serie es opcional dentro del rango pautado.','5':'OMITIR en taper.'}),
       E('gemelos-prensa','Gemelos en prensa / de pie','kg/lado',90,
-        W5(2,2,0,2,0),W5('12','13','—','12','—'),W5('3','2-3','2','3','—'),W5('35','35','35','35','—'),
+        W5(2,2,0,0,0),W5('12','13','—','—','—'),W5('3','2-3','2','3','—'),W5('35','35','35','35','—'),
         {'4':'OMITIR si hay fatiga de carrera o pádel.','5':'OMITIR en taper.'}),
       E('elevaciones-piernas','Elevaciones de piernas colgando','peso corporal',60,
-        W5(2,2,0,1,0),W5('15','15','—','12','—'),W5('técnico','técnico','técnico','técnico','—'),W5('Peso corporal','Peso corporal','Peso corporal','Peso corporal','—'),
+        W5(2,2,0,0,0),W5('15','15','—','—','—'),W5('técnico','técnico','técnico','técnico','—'),W5('Peso corporal','Peso corporal','Peso corporal','Peso corporal','—'),
         {'5':'OMITIR en taper.'}),
       E('abd-wheel','Ab Wheel','peso corporal',60,
-        W5(2,2,0,1,0),W5('10-12','10-12','—','8-10','—'),W5('técnico','técnico','técnico','técnico','—'),W5('Peso corporal','Peso corporal','Peso corporal','Peso corporal','—'),
+        W5(2,2,0,0,0),W5('10-12','10-12','—','—','—'),W5('técnico','técnico','técnico','técnico','—'),W5('Peso corporal','Peso corporal','Peso corporal','Peso corporal','—'),
         {'5':'OMITIR en taper.'})
     ]},
 
@@ -126,23 +126,23 @@
         W5(2,2,2,2,0),W5('4','5','5','5','—'),W5('3','2-3','2','1-2','—'),W5('Peso corporal','Peso corporal','Peso corporal','Peso corporal','—'),
         {'5':'OMITIR por taper.'}),
       E('elevaciones-laterales-especializacion','Elevaciones laterales en polea','kg',90,
-        W5(3,3,3,3,0),W5('17','18','20','20','—'),W5('3','2-3','2','1','—'),W5('2,5','2,5','2,5','2,5','—'),
+        W5(3,3,3,3,0),W5('17','18','20','18-20','—'),W5('3','2-3','2','1-2','—'),W5('2,5','2,5','2,5','2,5','—'),
         {'5':'OMITIR por taper.'}),
       E('pajaros-peck-deck-especializacion','Pájaros en Peck Deck','kg',90,
         W5(2,3,3,3,0),W5('16','17','18','18','—'),W5('3','2-3','2','1-2','—'),W5('10','10','10','10','—'),
         {'5':'OMITIR por taper.'}),
       E('curl-biceps-polea','Curl de bíceps en polea','kg',90,
-        W5(2,2,2,2,0),W5('10','11','12','12','—'),W5('3','2-3','2','1','—'),W5('22,5','22,5','22,5','22,5','—'),
+        W5(2,2,2,2,0),W5('10','11','12','13','—'),W5('3','2-3','2','1-2','—'),W5('22,5','22,5','22,5','22,5','—'),
         {'5':'OMITIR por taper.'}),
       E('extension-triceps-overhead','Extensión de tríceps overhead','kg',90,
         W5(2,2,2,2,0),W5('10','11','12','12','—'),W5('3','2-3','2','1','—'),W5('22,5','22,5','22,5','22,5','—'),
         {'5':'OMITIR por taper.'}),
       E('pallof-press-especializacion','Pallof Press','kg',60,
-        W5(1,1,1,1,0),W5('12/lado','12/lado','12/lado','12/lado','—'),W5('técnico','técnico','técnico','técnico','—'),W5('10','10','10','10','—'),
+        W5(1,1,1,3,0),W5('12/lado','12/lado','12/lado','12/lado','—'),W5('técnico','técnico','técnico','2-3','—'),W5('10','10','10','10','—'),
         {'5':'OMITIR por taper.'}),
       E('abd-wheel-especializacion','Ab Wheel','peso corporal',75,
-        W5(1,3,3,3,0),W5('8-10','10','10-12','10-12','—'),W5('3','2-3','2','1-2','—'),W5('Peso corporal','Peso corporal','Peso corporal','Peso corporal','—'),
-        {'2':'Descanso 60-90 s.','3':'Descanso 60-90 s.','4':'Descanso 60-90 s; no alcanzar fallo.','5':'OMITIR por taper.'})
+        W5(1,3,3,3,0),W5('8-10','10','10-12','12','—'),W5('3','2-3','2','2-3','—'),W5('Peso corporal','Peso corporal','Peso corporal','Peso corporal','—'),
+        {'2':'Descanso 60-90 s.','3':'Descanso 60-90 s.','4':'3x12 con técnica prioritaria; descanso 60-90 s; mantener aproximadamente RIR 2-3.','5':'OMITIR por taper.'})
     ]}
   ];
 
@@ -153,13 +153,13 @@
       '1':'Upper 3 · Lower 3',
       '2':'Upper 2-3 · Lower 2-3',
       '3':'Upper 2 · Lower 3-4',
-      '4':'Upper 1-2 · Lower 3',
+      '4':'Upper 1-2 · sin Lower · pádel sustituye C1',
       '5':'RIR 4 · taper'
     },
     exerciseRir:{},
     revision:REVISION,
-    progressionRule:'Desde Semana 2, diferenciar Especialización respecto a Upper B. Semana 3 (23-29/11): Upper RIR 2; Lower A reducido RIR 3-4; Lower B omitido; C2 suave miércoles; C1 jueves condicionado a recuperación; C3 hasta 17 km alrededor de 5:30/km solo si cómodo. No añadir sesiones para compensar entrenamientos omitidos. No hay pádel previsto; si aparece uno, redistribuir la carga antes de añadirlo. Semanas 1, 2, 4 y 5 mantienen su planificación previa.',
-    deloadGuidelines:'Semana 4: pico de esfuerzo Upper sin fallo + reducción progresiva de Lower. Accesorios de Upper/Especialización pueden llegar a RIR 1 sin fallo muscular. Semana 5: taper completo y Especialización eliminada. No progresar Lower si interfiere con carrera o pádel.'
+    progressionRule:'Semanas 1-3 completadas sin cambios. Semana 4 (30/11-06/12): pico de intensidad Upper RIR 1-2, sin fallo; Lower A y Lower B eliminados; Especialización miércoles por la mañana y pádel por la tarde/noche; el pádel sustituye C1; C2 jueves opcional solo si las piernas están recuperadas; C3 domingo 10-12 km cómodo. No recuperar C1 ni Especialización si se omiten. Semana 5 mantiene taper completo RIR 4.',
+    deloadGuidelines:'Semana 4: máxima intensidad de tren superior sin fallo y eliminación completa de Lower A/Lower B. Pádel sustituye C1. C2 opcional según recuperación. Priorizar frescura de piernas. Semana 5: descarga completa RIR 4 y volumen reducido; Especialización eliminada.'
   };
   MASTER.forEach(r=>r.exercises.forEach(e=>{PLAN.exerciseRir[e.key]=clone(e.weeklyRir);}));
 
@@ -178,8 +178,9 @@
       ['Sáb 28/11','Descanso'],['Dom 29/11','C3 · máximo 17 km · ~5:30/km si cómodo · Lower B OMITIDO']
     ],
     '4':[
-      ['Lun 30/11','Upper A + C2'],['Mar 01/12','Lower A reducido'],['Mié 02/12','Especialización · si hay pádel, el pádel la sustituye'],['Jue 03/12','Lower B reducido'],
-      ['Vie 04/12','C1 + Upper B'],['Sáb 05/12','Descanso'],['Dom 06/12','C3 · 10-12 km']
+      ['Lun 30/11','Upper A · RIR 1-2'],['Mar 01/12','Descanso'],['Mié 02/12','Especialización por la mañana + pádel por la tarde/noche · separar ≥6 h'],
+      ['Jue 03/12','C2 suave OPCIONAL · solo si piernas recuperadas'],['Vie 04/12','Upper B · RIR 1-2'],
+      ['Sáb 05/12','Descanso'],['Dom 06/12','C3 · 10-12 km · tirada de descarga']
     ],
     '5':[
       ['Lun 07/12','Upper A taper + C2'],['Mar 08/12','Lower A taper'],['Mié 09/12','Descanso · Especialización eliminada por taper'],['Jue 10/12','Lower B omitido'],
@@ -204,9 +205,8 @@
       C3:{session:'C3',type:'Tirada larga específica · máximo 17 km',visual:'cardio-c3',icon:'endurance',training:'Máximo 17 km · km 1-3 a 5:40-5:45/km · km 4-10 a 5:30-5:35/km si cómodo · km 11-14 ~5:30/km sin forzar · km 15-17 ~5:30/km solo si estable, sin dolor y con buenas sensaciones',duration:'Hasta 17 km',objective:'RPE 4-5 la mayor parte · no buscar final rápido. 5:30/km es orientativo, no obligatorio.',notes:'Punto de decisión km 10-14: continuar a 17 km solo si vas cómodo, sin molestias y con esfuerzo estable. Si hay fatiga creciente, pulso anormal o necesitas forzar, terminar ~14-15 km o antes. Si hay dolor localizado o cambia la pisada, interrumpir. Tras dos C3 con malas sensaciones, no forzar ni distancia ni ritmo. Llevar agua y practicar hidratación/ingesta de hidratos según tolerancia.',preferredDay:'Domingo 29/11'}
     },
     4:{
-      C1:{session:'C1',type:'Calidad / rendimiento',visual:'cardio-c1',icon:'speed',training:`15' + 3 × 6' a 4:55-5:05/km (rec. 2') + 10'`,duration:'Aprox. 47 min',objective:'RPE 6-7.',notes:'Semana de pico Upper y descarga progresiva Lower. Ajustar según pádel.',preferredDay:'Viernes 04/12'},
-      C2:{session:'C2',type:'Base aeróbica',visual:'cardio-c2',icon:'endurance',training:`40-45' · ritmo orientativo 6:20-6:45/km`,duration:'40-45 min',objective:'Z2 + RPE 3-4.',notes:'Mantener fácil.',preferredDay:'Lunes 30/11'},
-      C3:{session:'C3',type:'Tirada larga específica',visual:'cardio-c3',icon:'endurance',training:'10-12 km · 5:20-5:30/km',duration:'10-12 km',objective:'RPE 4-5.',notes:'Sin progresión final.',preferredDay:'Domingo 06/12'}
+      C2:{session:'C2',type:'Base aeróbica suave · opcional',visual:'cardio-c2',icon:'endurance',training:`30-40' · ritmo orientativo 6:20-6:50/km`,duration:'30-40 min',objective:'Z2 · RPE 3-4 · recuperación activa.',notes:'Realizar únicamente si las piernas están recuperadas del pádel. Si existe fatiga muscular importante, omitir sin recuperar la sesión.',preferredDay:'Jueves 03/12'},
+      C3:{session:'C3',type:'Tirada de descarga',visual:'cardio-c3',icon:'endurance',training:'10-12 km · ritmo orientativo 5:40-6:00/km',duration:'10-12 km',objective:'RPE 3-4 · cómoda · sin progresión final.',notes:'Mantener sensaciones de carrera y recuperar frescura para la media maratón. Reducir ritmo si es necesario para mantener esfuerzo cómodo. No forzar los 12 km si existe fatiga acumulada.',preferredDay:'Domingo 06/12'}
     },
     5:{
       C1:{session:'C1',type:'Activación de calidad',visual:'cardio-c1',icon:'speed',training:`10-15' + 3 × 3' a 4:55-5:05/km (rec. 2') + 10'`,duration:'Activación',objective:'Activación, no entrenamiento duro.',notes:'Semana de carrera. Evitar pádel.',preferredDay:'Viernes 11/12'},
@@ -508,13 +508,13 @@
     const active=activeDate();
     const week=active?weekNow():1;
     const schedule=SCHEDULE[String(week)]||SCHEDULE['1'];
-    const weekLabel=week===1?'RIR 3':week===2?'RIR 2-3':week===3?'Upper RIR 2 · Lower A reducido RIR 3-4 · sin Lower B':week===4?'Pico Upper · Lower reducido':'Taper + media maratón';
+    const weekLabel=week===1?'RIR 3':week===2?'RIR 2-3':week===3?'Upper RIR 2 · Lower A reducido RIR 3-4 · sin Lower B':week===4?'Pico Upper RIR 1-2 · sin Lower · pádel sustituye C1':'Taper + media maratón';
     c.innerHTML=`
       <div class="eyebrow" style="color:#2563eb">${active?`Mesociclo 4 · Semana ${week} activa`:'Próximo bloque · cargado'}</div>
       <h3 style="margin:5px 0 7px">Mesociclo 4 · Media maratón</h3>
       <div class="muted small">09 nov – 13 dic · 4 días base + Especialización S1-S4 · C1/C2/C3 · media maratón 13/12</div>
       <div class="small" style="margin-top:9px"><strong>Objetivo:</strong> mantener/progresar fuerza e hipertrofia mientras se prepara la media maratón.</div>
-      <div class="small" style="margin-top:8px"><strong>${active?'Semana actual':'Semana 1'}:</strong> ${weekLabel}. ${week<5?'Especialización: dominadas libres + deltoides + brazos + core; Upper B: dominadas asistidas. Si hay pádel, Especialización se sustituye y no se recupera.':'Especialización eliminada por taper.'} Tirada prioritaria: ${week===3?'17 km el 29/11':week===5?'media maratón 21,1 km':'domingo C3'}.</div>
+      <div class="small" style="margin-top:8px"><strong>${active?'Semana actual':'Semana 1'}:</strong> ${weekLabel}. ${week===4?'Especialización se mantiene por la mañana y el pádel por la tarde/noche; separar ≥6 h. El pádel sustituye C1. C2 es opcional.':week<5?'Especialización: dominadas libres + deltoides + brazos + core; Upper B: dominadas asistidas. Si hay pádel, Especialización se sustituye y no se recupera.':'Especialización eliminada por taper.'} Tirada prioritaria: ${week===3?'17 km el 29/11':week===5?'media maratón 21,1 km':'domingo C3'}.</div>
       <div class="small" style="margin-top:10px">${schedule.map(([d,x])=>`<div style="margin-top:4px"><strong>${esc2(d)}:</strong> ${esc2(x)}</div>`).join('')}</div>
       <details style="margin-top:12px"><summary class="small" style="font-weight:900;cursor:pointer">Reglas de pádel</summary>
         <div class="small muted" style="margin-top:7px">${PADEL_RULES.map(x=>`<div style="margin-top:4px">• ${esc2(x)}</div>`).join('')}</div>
