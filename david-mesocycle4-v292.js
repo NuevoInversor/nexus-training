@@ -1,5 +1,5 @@
 (() => {
-  const VERSION='v3.01';
+  const VERSION='v3.09';
   const ID='mesociclo-4-2026-11-09';
   const CARDIO_ID='cardio-mesociclo-4-2026-11-09';
   const START='2026-11-09', END='2026-12-13';
