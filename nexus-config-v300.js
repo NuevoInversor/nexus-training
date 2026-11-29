@@ -6,11 +6,11 @@ window.NEXUS_CLOUD = {
 
 (() => {
   if(document.documentElement.dataset.nexusModule==='nutrition') return;
-  const VERSION='v3.00';
-  const RELEASE='3.00';
+  const VERSION='v3.01';
+  const RELEASE='3.01';
   const failures=[];
   const releaseURL=src=>src.split('?')[0]+'?release='+RELEASE;
-  const STAMP='24/11/2026 22:43:00';
+  const STAMP='29/11/2026 22:51:00';
   const VERSION_TEXT=`Training - ${VERSION} (${STAMP})`;
 
   function setVersion(){
@@ -80,7 +80,7 @@ window.NEXUS_CLOUD = {
     try{
       if(typeof renderAll==='function') renderAll();
       else if(typeof renderHome==='function') renderHome();
-    }catch(e){console.warn('Nexus v3.00 final render:',e)}
+    }catch(e){console.warn('Nexus v3.01 final render:',e)}
     setTimeout(()=>{
       try{
         if(typeof renderHome==='function') renderHome();
