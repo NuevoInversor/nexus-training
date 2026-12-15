@@ -6,11 +6,11 @@ window.NEXUS_CLOUD = {
 
 (() => {
   if(document.documentElement.dataset.nexusModule==='nutrition') return;
-  const VERSION='v3.10';
-  const RELEASE='3.10';
+  const VERSION='v3.11';
+  const RELEASE='3.11';
   const failures=[];
   const releaseURL=src=>src.split('?')[0]+'?release='+RELEASE;
-  const STAMP='07/12/2026 20:31:00';
+  const STAMP='15/12/2026 17:44:00';
   const VERSION_TEXT=`Training - ${VERSION} (${STAMP})`;
 
   function setVersion(){
@@ -61,7 +61,7 @@ window.NEXUS_CLOUD = {
     const panel=document.querySelector('#profileGate .profile-panel');
     if(!panel || panel.querySelector('#nutritionEntry')) return;
     const a=document.createElement('a');
-    a.id='nutritionEntry'; a.href='nutrition.html?v=3.10'; a.className='profile-choice';
+    a.id='nutritionEntry'; a.href='nutrition.html?v=3.11'; a.className='profile-choice';
     
     a.innerHTML='<span class="row"><span class="profile-avatar" aria-hidden="true">🍴</span><span><span class="profile-choice-name">Nutrición</span><br><span style="font-size:12px;color:#a7f3d0">Menú semanal y recetario</span></span></span><span class="profile-arrow" aria-hidden="true">›</span>';
     const divider=document.createElement('hr');
@@ -80,7 +80,7 @@ window.NEXUS_CLOUD = {
     try{
       if(typeof renderAll==='function') renderAll();
       else if(typeof renderHome==='function') renderHome();
-    }catch(e){console.warn('Nexus v3.10 final render:',e)}
+    }catch(e){console.warn('Nexus v3.11 final render:',e)}
     setTimeout(()=>{
       try{
         if(typeof renderHome==='function') renderHome();
@@ -139,6 +139,7 @@ window.NEXUS_CLOUD = {
     ['david-workout-date-fix-v289.js','data-nexus-david-workout-date-fix'],
     ['david-recovery-week-v290.js','data-nexus-david-recovery-week'],
     ['david-mesocycle4-v292.js','data-nexus-david-mesocycle4'],
+    ['david-transition-week-v311.js','data-nexus-david-transition-week'],
     ['mesocycle3-history-v279.js','data-nexus-mesocycle3-history'],
     ['workout-completion-v244.js','data-nexus-workout-completion'],
     ['cardio-persistence-v245.js','data-nexus-cardio-persistence'],
