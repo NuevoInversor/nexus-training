@@ -6,11 +6,11 @@ window.NEXUS_CLOUD = {
 
 (() => {
   if(document.documentElement.dataset.nexusModule==='nutrition') return;
-  const VERSION='v3.12';
-  const RELEASE='3.12';
+  const VERSION='v3.13';
+  const RELEASE='3.13';
   const failures=[];
   const releaseURL=src=>src.split('?')[0]+'?release='+RELEASE;
-  const STAMP='21/12/2026 08:57:00';
+  const STAMP='21/12/2026 12:10:00';
   const VERSION_TEXT=`Training - ${VERSION} (${STAMP})`;
 
   function setVersion(){
@@ -61,7 +61,7 @@ window.NEXUS_CLOUD = {
     const panel=document.querySelector('#profileGate .profile-panel');
     if(!panel || panel.querySelector('#nutritionEntry')) return;
     const a=document.createElement('a');
-    a.id='nutritionEntry'; a.href='nutrition.html?v=3.12'; a.className='profile-choice';
+    a.id='nutritionEntry'; a.href='nutrition.html?v=3.13'; a.className='profile-choice';
     
     a.innerHTML='<span class="row"><span class="profile-avatar" aria-hidden="true">🍴</span><span><span class="profile-choice-name">Nutrición</span><br><span style="font-size:12px;color:#a7f3d0">Menú semanal y recetario</span></span></span><span class="profile-arrow" aria-hidden="true">›</span>';
     const divider=document.createElement('hr');
@@ -80,7 +80,7 @@ window.NEXUS_CLOUD = {
     try{
       if(typeof renderAll==='function') renderAll();
       else if(typeof renderHome==='function') renderHome();
-    }catch(e){console.warn('Nexus v3.12 final render:',e)}
+    }catch(e){console.warn('Nexus v3.13 final render:',e)}
     setTimeout(()=>{
       try{
         if(typeof renderHome==='function') renderHome();
@@ -129,6 +129,7 @@ window.NEXUS_CLOUD = {
     ['plan-editor-v220.js','data-nexus-plan-editor'],
     ['home-mesocycle-v221.js','data-nexus-home-mesocycle'],
     ['polar-intelligence-v222.js','data-nexus-polar-intelligence'],
+    ['polar-swimming-v313.js','data-nexus-polar-swimming'],
     ['polar-padel-v277.js','data-nexus-polar-padel'],
     ['polar-indoor-cycling-v285.js','data-nexus-polar-indoor-cycling'],
     ['ana-polar-workout-fix-v286.js','data-nexus-ana-polar-workout-fix'],
