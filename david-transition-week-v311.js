@@ -2,7 +2,7 @@
   const VERSION='v3.11';
   const ID='transicion-post-m4-2026-12-15';
   const START='2026-12-15';
-  const END='2026-12-21';
+  const END='2026-12-20';
   const REVISION='transition-post-m4-v1';
 
   const clone=x=>JSON.parse(JSON.stringify(x));
