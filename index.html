@@ -960,7 +960,18 @@ function init(){
 
   renderAll();
 }
-function setView(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===id));if(id==='workoutView')renderWorkout();if(id==='historyView')renderHistory()}
+function nexusTodayISO(){
+  return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+}
+function setView(id){
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));
+  document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===id));
+  if(id==='workoutView')renderWorkout();
+  if(id==='historyView'){
+    historyMonthCursor=monthKeyFromISO(nexusTodayISO());
+    renderHistory();
+  }
+}
 function renderAll(){renderHome();renderWorkout();renderHistory()}
 
 function renderHome(){
@@ -1697,8 +1708,7 @@ function openHistoryActivity(activityId){
 
 function changeHistoryMonth(delta){
   if(!historyMonthCursor){
-    const ref = workouts[0] ? getWorkoutDateISO(workouts[0]) : new Date().toISOString().slice(0,10);
-    historyMonthCursor = monthKeyFromISO(ref);
+    historyMonthCursor = monthKeyFromISO(nexusTodayISO());
   }
   historyMonthCursor = shiftMonthKey(historyMonthCursor, delta);
   renderHistory();
@@ -1708,8 +1718,7 @@ function renderHistory(){
   document.getElementById('sessionCountPill').textContent=`${workouts.length} sesiones`;
 
   if(!historyMonthCursor){
-    const ref = workouts[0] ? getWorkoutDateISO(workouts[0]) : new Date().toISOString().slice(0,10);
-    historyMonthCursor = monthKeyFromISO(ref);
+    historyMonthCursor = monthKeyFromISO(nexusTodayISO());
   }
 
   document.getElementById('historyMonthLabel').textContent = formatMonthLabel(historyMonthCursor);
@@ -1730,7 +1739,7 @@ function renderHistory(){
   const [year, month] = historyMonthCursor.split('-').map(Number);
   const daysInMonth = new Date(year, month, 0).getDate();
   const firstWeekday = (new Date(year, month-1, 1).getDay() + 6) % 7;
-  const todayIso = new Date().toISOString().slice(0,10);
+  const todayIso = nexusTodayISO();
 
   const headers = ['LUN','MAR','MIÉ','JUE','VIE','SÁB','DOM']
     .map(d=>`<div class="calendar-weekday">${d}</div>`).join('');
