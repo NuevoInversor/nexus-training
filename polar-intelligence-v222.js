@@ -1,6 +1,6 @@
 (() => {
-  const VERSION='v2.66';
-  const STAMP='21/09/2026 18:24:00';
+  const VERSION='v3.13';
+  const STAMP='21/12/2026 12:08:00';
   const CFG=window.NEXUS_CLOUD||{};
   const BASE=(CFG.url||'').replace(/\/$/,'')+'/functions/v1';
   const BOOT_KEY='nexus_polar_v222_bootstrap';
@@ -214,7 +214,7 @@
     if(id==='63')return{factor:0.85,kind:'Mixta'};
     const benefit=String(session?.trainingBenefit||'').toUpperCase();
     if(benefit.includes('RECOVERY'))return{factor:0.20,kind:'Regenerativa'};
-    if(['1','17','3','55','118'].includes(id))return{factor:1.00,kind:'Cardio'};
+    if(['1','17','3','55','103','118'].includes(id))return{factor:1.00,kind:'Cardio'};
     return{factor:0.85,kind:'Mixta'};
   }
 
@@ -345,6 +345,7 @@
     if(id==='65')return'pilates';
     if(id==='63')return'step';
     if(id==='118')return'spinning';
+    if(id==='103')return'swim';
     return'other';
   }
 
